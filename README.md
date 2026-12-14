@@ -23,7 +23,7 @@ The dataset contains academic and behavioral attributes of students, including:
 
 The final grade (**G3**) is used as the prediction target.
 
-> Note: The dataset is downloaded manually from Kaggle and is not uploaded to this repository in compliance with Kaggle’s data usage policy.
+> The Portuguese-class file (`student-por.csv`) is included in this repository. The dataset was published by P. Cortez and A. Silva (2008) in the UCI Machine Learning Repository under a CC BY 4.0 licence; the Kaggle link above is a copy of it.
 
 ---
 
@@ -69,6 +69,25 @@ This project demonstrates a simple and interpretable supervised learning approac
 It reinforces core machine learning concepts such as data preprocessing, model training, evaluation, and result interpretation.
 
 The focus of this project is on clarity, correctness, and learning rather than model complexity.
+
+---
+
+## Run it
+
+```bash
+pip install -r requirements.txt
+jupyter notebook Student_Performance_Analysis.ipynb
+```
+
+The notebook reads `student-por.csv` from the same folder. It also runs in Google Colab if you upload the CSV first.
+
+## Repository contents
+
+```
+Student_Performance_Analysis.ipynb   full analysis and model
+student-por.csv                      dataset (649 students)
+requirements.txt
+```
 
 ---
 
